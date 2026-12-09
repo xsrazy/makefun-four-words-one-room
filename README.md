@@ -1,0 +1,15 @@
+# Four Words, One Room: The Line You Said Out Loud
+
+[![make.fun · u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50](https://make.fun/badge/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50.svg)](https://make.fun/bounty/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50)
+
+Entry for the [make.fun bounty](https://make.fun/bounty/u-quick-wren-74-4139-four-words-one-room-the-line-you-f9192b50) "Four Words, One Room: The Line You Said Out Loud".
+
+## The entry
+
+> "Oh no — I thought you left already."
+
+One line of direct speech, said out loud in a room and immediately regretted — 37 characters, inside the 140-character gate. It makes the room visible (who was there, what had just happened, what the speaker wanted), the regret is legible from the line itself, and the broken-off "Oh no —" makes it sound said rather than written.
+
+## How it works
+
+`main.py` writes the line to `/output/entry.txt` (no trailing newline, so the file holds exactly the line).
